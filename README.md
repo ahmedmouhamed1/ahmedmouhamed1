@@ -4,7 +4,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ahmed-mohamed-a237472b4/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:ahmedd016322@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Open_to-Remote_roles-2ea44f?style=for-the-badge" alt="Open to remote roles"/>
+  <img src="https://img.shields.io/badge/Open%20to-Remote%20roles-2ea44f?style=for-the-badge" alt="Open to remote roles"/>
 </p>
 
 I build backend systems with **C#, .NET and ASP.NET Core**: REST APIs with Clean Architecture,
